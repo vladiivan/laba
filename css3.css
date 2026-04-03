@@ -1,0 +1,233 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #fafafa;
+}
+
+h1 {
+    clear: both;
+    margin: 40px 0 20px;
+    font-size: 24px;
+    border-left: 4px solid #3498db;
+    padding-left: 15px;
+}
+
+.top-menu {
+    background: #333;
+    padding: 10px 0;
+    margin-bottom: 20px;
+    text-align: center;
+    overflow: hidden;
+}
+.top-menu a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: inline-block;
+}
+.top-menu a:hover {
+    background: #555;
+}
+
+.row {
+    width: 100%;
+    border: 1px solid #ccc;
+    overflow: auto;
+    background: #fff;
+}
+.left-col {
+    float: left;
+    width: 220px;
+    background: #f4f4f4;
+    padding: 15px;
+    min-height: 300px;
+    border-right: 1px solid #ddd;
+}
+.right-col {
+    float: right;
+    width: 220px;
+    background: #f4f4f4;
+    padding: 15px;
+    min-height: 300px;
+    border-left: 1px solid #ddd;
+}
+.center-col {
+    overflow: hidden;
+    padding: 15px;
+    min-height: 300px;
+}
+
+.blocks-wrapper {
+    text-align: center;
+}
+.base, .base2, .base3 {
+    display: inline-block;
+    margin: 10px 15px;
+    vertical-align: top;
+}
+
+/* Блок */
+.base {
+    position: relative;
+    width: 180px;
+    height: 100px;
+    border-style: solid;
+    border-color: #67f562;
+    background: linear-gradient(to right, #d1f55b, #c2e9ff);
+    overflow: hidden;
+}
+.txt {
+    font-size: 32px;
+    font-family: arial;
+    font-weight: bold;
+    margin: 0;
+    line-height: 100px;
+    text-align: center;
+}
+.layer, .layer2, .layer3 {
+        position: absolute;
+        left: 0;
+        width: 100%;
+        height: 30%;
+        background-color: rgba(0, 0, 0, 0.8);
+        color: white;
+        text-align: center;
+        padding: 10px;
+        font-size: 16px;
+        text-decoration: none;
+        transition: bottom 0.3s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 2;
+      }
+.base:hover .layer {
+    top: 60%;
+}
+
+/* Блок 2*/
+.base2 {
+    position: relative;
+    width: 180px;
+    height: 100px;
+    border-style: solid;
+    border-color: #3b82f6;
+    background: linear-gradient(to right, #60a5fa, #3b82f6);
+    overflow: hidden;
+}
+
+.base2:hover .layer2 {
+    top: 60%;
+}
+
+.base3 {
+    position: relative;
+    width: 180px;
+    height: 100px;
+    border-style: solid;
+    border-color: #f97316;
+    background: linear-gradient(to right, #fb923c, #f97316);
+    overflow: hidden;
+}
+
+.base3:hover .layer3 {
+    top: 60%;
+}
+.vert-menu {
+    list-style: none;
+    padding: 0;
+    width: 220px;
+    background: #f4f4f4;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+.vert-menu li {
+    position: relative;
+    border-bottom: 1px solid #ddd;
+}
+.vert-menu li:last-child {
+    border-bottom: none;
+}
+.vert-menu a {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #333;
+    background: #f4f4f4;
+    font-size: 14px;
+}
+.vert-menu a:hover {
+    background: #ddd;
+}
+.vert-menu .submenu {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    width: 220px;
+    list-style: none;
+    padding: 0;
+    background: #fff;
+    border: 1px solid #ccc;
+    z-index: 100;
+}
+.vert-menu li:hover > .submenu {
+    display: block;
+}
+
+.double-menu .submenu {
+    left: 100%;
+    top: 0;
+}
+.double-menu li:hover > .submenu {
+    display: block;
+}
+.double-menu .submenu .submenu {
+    left: 100%;
+    top: 0;
+}
+.double-menu .submenu li {
+    position: relative;
+}
+
+.vert-menu2 {
+    list-style: none;
+    padding: 0;
+    width: 220px;
+    background: #f4f4f4;
+    border: 1px solid #ccc;
+}
+.vert-menu2 li {
+   
+    border-bottom: 1px solid #ddd;
+}
+.vert-menu2 li:last-child {
+    border-bottom: none;
+}
+.vert-menu2 a {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #333;
+    background: #f4f4f4;
+    font-size: 14px;
+}
+.vert-menu2 a:hover {
+    background: #ddd;
+}
+.vert-menu2 .submenu2 {
+    font-weight: bold;
+    display: none;
+    left: 0;
+    top: 100%;
+    width: 220px;
+    list-style: none;
+    padding: 0;
+    background: #fff;
+    border: 1px solid #000000;
+    z-index: 100;
+}
+.vert-menu2 li:hover > .submenu2 {
+    display: block;
+}

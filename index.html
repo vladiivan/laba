@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторная работа №3</title>
+    <link rel="stylesheet" href="css3.css">
+</head>
+<body>
+
+    <h1>Задание 1. Трёхколоночный макет с всплывающим пояснением</h1>
+
+    <div class="top-menu">
+        <a href="#">ГЛАВНАЯ</a>
+        <a href="#">ОТДЕЛ ПРОДАЖ</a>
+        <a href="#">ПОСТАВЩИКИ</a>
+        <a href="#">КОНТАКТЫ</a>
+        <a href="#">О НАС</a>
+    </div>
+
+    <div class="row">
+        <div class="left-col">
+            <h2>Новости</h2>
+            <p>15 марта открыт новый офис в Санкт-Петербурге.</p>
+            <p>С 1 апреля обновлены условия сотрудничества.</p>
+            <p>Новые поступления техники.</p>
+        </div>
+
+        <div class="right-col">
+            <h2>Контакты</h2>
+            <p><strong>Телефон:</strong> +7 (495) 123-45-67</p>
+            <p><strong>Email:</strong> info@company.ru</p>
+            <h3>Режим работы</h3>
+            <p>Пн-Пт: 9:00 - 18:00</p>
+        </div>
+
+        <div class="center-col">
+            <div class="blocks-wrapper">
+                <div class="base">
+                    <p class="txt">CSS</p>
+                    <a href="#" class="layer">чета вывел</a>
+                </div>
+                
+                <div class="base2">
+                    <p class="txt">HTML</p>
+                    <a href="#" class="layer2">чета вывел</a>
+                </div>
+                
+                <div class="base3">
+                    <p class="txt">JS</p>
+                    <a href="#" class="layer3">чета вывел</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <h1>Задание 2*. Вертикальное меню с двойной вложенностью</h1>
+    
+    <ul class="vert-menu double-menu">
+        <li>
+            <a href="#">Главная</a>
+            <ul class="submenu">
+                <li><a href="#">Главная страница</a></li>
+                <li><a href="#">Контакты</a></li>
+                <li>
+                    <a href="#">О Нас</a>
+                    <ul class="submenu">
+                        <li><a href="#">История</a></li>
+                        <li><a href="#">Команда</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+        <li>
+            <a href="#">Отделы продаж</a>
+            <ul class="submenu">
+                <li><a href="#">Оптовый отдел</a></li>
+                <li><a href="#">Розничный отдел</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="#">Поставщики</a>
+            <ul class="submenu">
+                <li><a href="#">ООО "Дизайн"</a></li>
+                <li><a href="#">ООО "Арт"</a></li>
+                <li>
+                    <a href="#">ООО "Фотостиль"</a>
+                    <ul class="submenu">
+                        <li><a href="#">Студия</a></li>
+                        <li><a href="#">Портфолио</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+        <li><a href="#">Наши услуги</a></li>
+        <li><a href="#">Контакты</a></li>
+        <li><a href="#">О нас</a></li>
+    </ul>
+
+    <h1>Задание 3. Вертикальное меню с выпадающими подменю (другой вариант)</h1>
+    
+    <ul class="vert-menu2">
+        <li><a href="#">ГЛАВНАЯ</a></li>
+        <li><a href="#">ОТДЕЛЫ ПРОДАЖ</a></li>
+        <li>
+            <a href="#">ПОСТАВЩИКИ</a>
+            <ul class="submenu2">
+                <li><a href="#">ООО "Дизайн"</a></li>
+                <li><a href="#">ООО "Арт"</a></li>
+                <li><a href="#">ООО "Фотостиль"</a></li>
+            </ul>
+        </li>
+        <li><a href="#">НАШИ УСЛУГИ</a></li>
+        <li><a href="#">КОНТАКТЫ</a></li>
+        <li><a href="#">О НАС</a></li>
+    </ul>
+
+</body>
+</html>
